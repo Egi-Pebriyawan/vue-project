@@ -2,20 +2,9 @@
 <template>
   <!-- Section element containing the friends list -->
   <section>
-    <!-- Heading for the friends list -->
-    <h1>My Friends</h1>
-    <!-- Unordered list to display friends -->
-    <ul>
-      <!-- Loop through each friend in the friends array and display their information -->
-      <li v-for="friend in friends" :key="friend.id">
-        <!-- Display friend's name as a subheading -->
-        <h2>{{ friend.name }}</h2>
-        <!-- Display friend's phone number -->
-        <p>Phone: {{ friend.phone }}</p>
-        <!-- Display friend's email address -->
-        <p>Email: {{ friend.email }}</p>
-      </li>
-    </ul>
+    <FriendContact></FriendContact>
+    <FriendContact></FriendContact>
+    <FriendContact></FriendContact>
   </section>
 </template>
 
@@ -53,7 +42,7 @@ export default {
           id: 4,
           name: "Egi Pebriyawan",
           phone: "+1 456 789 0123",
-          email: "michael.johnson@example.com",
+          email: "egi.pebriyawan@example.com",
         },
       ],
     };

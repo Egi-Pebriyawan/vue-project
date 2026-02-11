@@ -1,9 +1,11 @@
-// Import the createApp function from Vue library
 import { createApp } from "vue";
+import App from "./App.vue"; // 'App' ini nama bebas
+import FriendContact from "./components/FriendContact.vue";
 
-// Import the App component from App.vue file
-import App from "./App.vue";
+const app = createApp(App); // Kita buat instance-nya dulu
 
-// Create a new Vue application instance using the App component
-// and mount it to the element with id 'app' in the DOM
-createApp(App).mount("#app");
+// Sekarang kita tempelkan komponen global ke instance 'app'
+app.component("FriendContact", FriendContact);
+
+// Terakhir, baru kita tampilkan ke layar
+app.mount("#app");
